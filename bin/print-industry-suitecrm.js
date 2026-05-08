@@ -1,0 +1,15 @@
+#!/usr/bin/env node
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const cdk = require("aws-cdk-lib");
+const suite_crm_ec2_stack_1 = require("../lib/suite-crm-ec2-stack");
+const app = new cdk.App();
+const account = app.node.tryGetContext('account');
+const region = app.node.tryGetContext('region');
+new suite_crm_ec2_stack_1.SuiteCrmEc2Stack(app, 'PrintIndustrySuiteCrmEc2Stack', {
+    env: {
+        account,
+        region,
+    },
+});
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoicHJpbnQtaW5kdXN0cnktc3VpdGVjcm0uanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJwcmludC1pbmR1c3RyeS1zdWl0ZWNybS50cyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiOzs7QUFDQSxtQ0FBbUM7QUFDbkMsb0VBQThEO0FBRTlELE1BQU0sR0FBRyxHQUFHLElBQUksR0FBRyxDQUFDLEdBQUcsRUFBRSxDQUFDO0FBQzFCLE1BQU0sT0FBTyxHQUFHLEdBQUcsQ0FBQyxJQUFJLENBQUMsYUFBYSxDQUFDLFNBQVMsQ0FBVyxDQUFDO0FBQzVELE1BQU0sTUFBTSxHQUFHLEdBQUcsQ0FBQyxJQUFJLENBQUMsYUFBYSxDQUFDLFFBQVEsQ0FBVyxDQUFDO0FBRTFELElBQUksc0NBQWdCLENBQUMsR0FBRyxFQUFFLCtCQUErQixFQUFFO0lBQ3pELEdBQUcsRUFBRTtRQUNILE9BQU87UUFDUCxNQUFNO0tBQ1A7Q0FDRixDQUFDLENBQUMiLCJzb3VyY2VzQ29udGVudCI6WyIjIS91c3IvYmluL2VudiBub2RlXG5pbXBvcnQgKiBhcyBjZGsgZnJvbSAnYXdzLWNkay1saWInO1xuaW1wb3J0IHsgU3VpdGVDcm1FYzJTdGFjayB9IGZyb20gJy4uL2xpYi9zdWl0ZS1jcm0tZWMyLXN0YWNrJztcblxuY29uc3QgYXBwID0gbmV3IGNkay5BcHAoKTtcbmNvbnN0IGFjY291bnQgPSBhcHAubm9kZS50cnlHZXRDb250ZXh0KCdhY2NvdW50JykgYXMgc3RyaW5nO1xuY29uc3QgcmVnaW9uID0gYXBwLm5vZGUudHJ5R2V0Q29udGV4dCgncmVnaW9uJykgYXMgc3RyaW5nO1xuXG5uZXcgU3VpdGVDcm1FYzJTdGFjayhhcHAsICdQcmludEluZHVzdHJ5U3VpdGVDcm1FYzJTdGFjaycsIHtcbiAgZW52OiB7XG4gICAgYWNjb3VudCxcbiAgICByZWdpb24sXG4gIH0sXG59KTtcbiJdfQ==

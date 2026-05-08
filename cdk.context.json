@@ -1,0 +1,66 @@
+{
+  "vpc-provider:account=975050317115:filter.isDefault=true:region=eu-north-1:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-04c0429d93d59502e",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "975050317115",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-005bf806424663da2",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "eu-north-1a",
+            "routeTableId": "rtb-0f7f78188b9eb01e5"
+          },
+          {
+            "subnetId": "subnet-00b99049e7de9a5c4",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "eu-north-1b",
+            "routeTableId": "rtb-0f7f78188b9eb01e5"
+          },
+          {
+            "subnetId": "subnet-07f13d0fb3d233c8f",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "eu-north-1c",
+            "routeTableId": "rtb-0f7f78188b9eb01e5"
+          }
+        ]
+      }
+    ]
+  },
+  "vpc-provider:account=975050317115:filter.isDefault=true:region=eu-central-1:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-00c3dfd37a64352b7",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "975050317115",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-08d728fdf79c060df",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "eu-central-1a",
+            "routeTableId": "rtb-0ac3bd35e2bd3eb39"
+          },
+          {
+            "subnetId": "subnet-0d281cbaca09dd98b",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "eu-central-1b",
+            "routeTableId": "rtb-0ac3bd35e2bd3eb39"
+          },
+          {
+            "subnetId": "subnet-0f6fe0bca5589a874",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "eu-central-1c",
+            "routeTableId": "rtb-0ac3bd35e2bd3eb39"
+          }
+        ]
+      }
+    ]
+  }
+}

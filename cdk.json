@@ -1,0 +1,15 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/print-industry-suitecrm.ts",
+  "context": {
+    "account": "975050317115",
+    "region": "eu-central-1",
+    "amiId": "ami-0bcdd2711348c0a70",
+    "hostedZoneId": "Z0874121G0XAZAVQBR4K",
+    "hostedZoneName": "printindustryandntic.com",
+    "previousIp": "3.64.255.169",
+    "domainNames": [
+      "system.printindustryandntic.com",
+      "www.system.printindustryandntic.com"
+    ]
+  }
+}
